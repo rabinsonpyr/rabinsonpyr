@@ -6,7 +6,7 @@
 
 About Me 🌐
 
-I'm a data scientist based in Copenhagen, recently graduated with a Master's degree in Data Science. I enjoy turning messy, real-world data into models and tools that people actually use — from fraud detection to end-to-end dashboards built for small businesses.
+I'm a data scientist / data engineer based in Copenhagen, recently graduated with a Master's degree in Data Science. I enjoy turning messy, real-world data into models and tools that people actually use — from fraud detection to end-to-end dashboards built for small businesses.
 
 What I'm Looking For 🚀
 
